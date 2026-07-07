@@ -1,0 +1,20 @@
+{
+  "name": "govdigest",
+  "version": "0.1.0",
+  "description": "GovDigest — pay-per-call DAO governance proposal digest (Snapshot-backed) for the OKX AI agent marketplace.",
+  "type": "commonjs",
+  "bin": {
+    "govdigest": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "serve": "node src/server.js",
+    "mcp": "node src/mcp-server.js",
+    "test": "node test/demo.js && node test/mcp-smoke.js && node test/x402.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "undici": "^6.27.0"
+  },
+  "license": "MIT"
+}

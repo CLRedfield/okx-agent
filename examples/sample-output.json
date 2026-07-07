@@ -1,0 +1,61 @@
+{
+  "_note": "Real output from `node src/cli.js uniswap all 3` (2026-07-07). Kept as a portfolio sample.",
+  "protocol": "uniswapgovernance.eth",
+  "fetched_at": "2026-07-07T08:53:40.905Z",
+  "count": 3,
+  "confidence": "high",
+  "source": "snapshot",
+  "proposals": [
+    {
+      "id": "0x5d596a4b437b2e7fe598a3c12552d8c91704f5615108d152b9facababac3a975",
+      "title": "[Temp Check] - Update Crosschain Governance Parameters for Avalanche, MegaETH, Soneium, and X Layer",
+      "status": "closed",
+      "summary": "Secure crosschain messaging is an integral part of Uniswap's governance model. Governance votes like protocol fee adjustments are executed by UNI holders on Ethereum Mainnet and must subsequently be relayed to destination chains. This proposal updates Uniswap's crosschain governance system to accommodate the latest best practices…",
+      "voting_ends_at": "2026-07-04T15:28:17.000Z",
+      "scores_total": 36219562.97,
+      "choices_breakdown": [
+        { "choice": "For", "pct": 100 },
+        { "choice": "Against", "pct": 0 },
+        { "choice": "Abstain", "pct": 0 }
+      ],
+      "for_pct": 100,
+      "against_pct": 0,
+      "quorum_met": true,
+      "url": "https://snapshot.org/#/uniswapgovernance.eth/proposal/0x5d596a4b437b2e7fe598a3c12552d8c91704f5615108d152b9facababac3a975"
+    },
+    {
+      "id": "0x34954750c83fdbea3d428e387aa7948eecd66d2f76c35f5588c3f1fd1e1f5c4d",
+      "title": "[Temp Check] Protocol Fee Expansion: Three More Chains",
+      "status": "closed",
+      "summary": "This proposal continues the protocol fee rollout, following proposals 92, 93, and 94. It uses the expedited governance process approved in UNIfication, where fee parameter update proposals can bypass the RFC stage and go directly to a five day Snapshot followed by an onchain vote…",
+      "voting_ends_at": "2026-05-21T17:30:00.000Z",
+      "scores_total": 48741731.63,
+      "choices_breakdown": [
+        { "choice": "For", "pct": 100 },
+        { "choice": "Against", "pct": 0 },
+        { "choice": "Abstain", "pct": 0 }
+      ],
+      "for_pct": 100,
+      "against_pct": 0,
+      "quorum_met": true,
+      "url": "https://snapshot.org/#/uniswapgovernance.eth/proposal/0x34954750c83fdbea3d428e387aa7948eecd66d2f76c35f5588c3f1fd1e1f5c4d"
+    },
+    {
+      "id": "0xd41b2db93c0348e9061bf786dfcb610d8f35e8447f2e90b37b8f30a9b1a3091e",
+      "title": "Return 12.5M Delegated Tokens to the Governance Timelock",
+      "status": "closed",
+      "summary": "With DUNI unlocking greater governance participation from UNI token holders, this proposal undelegates 12.5M UNI currently deployed via the Franchiser, returning the tokens to the Governance Timelock. These UNI were delegated from the treasury in 2022 and 2023…",
+      "voting_ends_at": "2026-05-08T12:57:27.000Z",
+      "scores_total": 18240048.43,
+      "choices_breakdown": [
+        { "choice": "For", "pct": 60.1 },
+        { "choice": "Against", "pct": 0 },
+        { "choice": "Abstain", "pct": 39.9 }
+      ],
+      "for_pct": 60.1,
+      "against_pct": 0,
+      "quorum_met": true,
+      "url": "https://snapshot.org/#/uniswapgovernance.eth/proposal/0xd41b2db93c0348e9061bf786dfcb610d8f35e8447f2e90b37b8f30a9b1a3091e"
+    }
+  ]
+}
